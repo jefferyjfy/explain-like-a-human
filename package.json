@@ -1,0 +1,35 @@
+{
+  "name": "explain-like-a-human",
+  "version": "1.0.0",
+  "description": "Cross-agent Skill & System Prompt Pack that turns dense AI jargon walls into crystal-clear, visual, non-binary, runnable human explanations.",
+  "type": "module",
+  "license": "MIT",
+  "author": "jefferyjfy",
+  "homepage": "https://github.com/jefferyjfy/explain-like-a-human#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jefferyjfy/explain-like-a-human.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jefferyjfy/explain-like-a-human/issues"
+  },
+  "keywords": [
+    "agent-skill",
+    "claude-code",
+    "codex-cli",
+    "gemini-cli",
+    "cursor-rules",
+    "system-prompt",
+    "prompt-engineering",
+    "technical-writing",
+    "visual-explanation",
+    "llm"
+  ],
+  "scripts": {
+    "test": "node scripts/validate.mjs",
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
