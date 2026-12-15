@@ -2,9 +2,9 @@
 
 # 🧠 explain-like-a-human
 
-**Turn lazy, jargon-heavy AI replies into crystal-clear, visual, non-binary, runnable human teaching.**
+**Make AI stop dumping dense jargon — get plain explanations, diagrams, fair trade-offs, and runnable code instead.**
 
-A cross-agent **Skill & System Prompt Pack** for **Claude Code**, **OpenAI Codex CLI**, **Gemini CLI / Antigravity**, **Cursor**, and **ChatGPT**.
+A drop-in skill and prompt pack for **Claude Code**, **Codex**, **Gemini**, **Cursor**, and **ChatGPT**.
 
 <p>
   <strong>English</strong> ·
@@ -34,11 +34,11 @@ A cross-agent **Skill & System Prompt Pack** for **Claude Code**, **OpenAI Codex
 
 ---
 
-## 💡 The Origin Story
+## 💡 Why this exists
 
-Most LLMs suffer from four stubborn habits when explaining technical concepts: they open with **walls of RFC jargon**, skip **visual diagrams**, declare **one dogmatic winner**, and compress answers into **lazy 5-line summaries** with hand-wavy pseudocode.
+Ask an AI how something works and you usually get the same frustrating reply: a wall of buzzwords, zero diagrams, a lazy "just use X" hot take, and half-finished `// implement here` pseudocode. You don't need a smarter model to fix that — you just need to stop it from taking shortcuts.
 
-This repository distills a single, battle-tested human teaching prompt into a reusable, cross-agent engineering skill:
+This project grew out of one casual prompt that unexpectedly worked better than anything else:
 
 > *"用人类的语言讲得更仔细一点，然后更生动、直接一点，最好能图文并茂，又可视化，好吧，讲得再好一点点。然后对比不同的情况，应该是两个都可以，有不同的用处。然后看一看什么情况用什么，也最好讲一点具体的实例，具体的代码之类的，都讲仔细一点，好吧，长一点。"*
 >
