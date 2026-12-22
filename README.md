@@ -84,6 +84,8 @@ Don't take our word for it — read the full side-by-side comparison on **"WebSo
 - **Before**: A typical 5-line textbook blurb you forget in 10 seconds.
 - **After**: FM radio vs. phone call mental model → Mermaid wire-level sequence diagram → 7-dimension tradeoff table → *"Use SSE / Use WebSocket / Hybrid"* matrix → runnable zero-dependency Node.js SSE server & WebSocket heartbeat server → Nginx buffering & HTTP/1.1 6-connection edge-case deep dive.
 
+For a version-control example, see [Git merge vs. rebase](./examples/git-merge-vs-rebase.md). The demo compares two histories that end with exactly the same files.
+
 ---
 
 ## ⚡ 1-Minute Installation
@@ -140,7 +142,8 @@ explain-like-a-human/
 │   ├── system-prompt.zh-CN.md      # Ready-to-paste Simplified Chinese System Prompt
 │   └── system-prompt.ja.md         # Ready-to-paste Japanese System Prompt
 ├── examples/
-│   └── before-vs-after.md          # Side-by-side showcase: WebSocket vs. SSE
+│   ├── before-vs-after.md          # Side-by-side showcase: WebSocket vs. SSE
+│   └── git-merge-vs-rebase.md      # Side-by-side showcase: Git merge vs. rebase
 ├── assets/
 │   └── hero-compare.svg            # Dark-mode GitHub hero comparison visual
 ├── scripts/
